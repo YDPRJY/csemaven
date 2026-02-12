@@ -5,6 +5,6 @@ package com.aditya.jnkins;
  */
 public class App {
     public static void main(String[] args) {
-        System.out.println("      dddhjhjhjh ");
+        System.out.println("dddhjhjhjh ");
     }
 }
